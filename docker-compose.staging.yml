@@ -1,0 +1,7 @@
+version: "3.9"
+services:
+  app:
+    image: ${DOCKER_REGISTRY}/myapp:${APP_IMAGE_TAG}
+    environment:
+      - APP_ENV=staging
+    restart: unless-stopped
